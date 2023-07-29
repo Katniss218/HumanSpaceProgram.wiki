@@ -1,1 +1,1 @@
-This project depends on UnityPlus (https://github.com/Katniss218/UnityPlus)
+This project depends on parts of UnityPlus (https://github.com/Katniss218/UnityPlus)
